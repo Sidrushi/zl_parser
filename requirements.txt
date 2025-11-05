@@ -1,0 +1,4 @@
+playwright==1.40.0
+beautifulsoup4==4.12.2
+tqdm==4.66.1
+argparse==1.0.0
